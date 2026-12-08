@@ -1,6 +1,6 @@
 module github.com/aaukhatov/shadow-tool
 
-go 1.23.5
+go 1.27
 
 require github.com/r3labs/diff/v3 v3.0.2
 
