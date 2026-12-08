@@ -10,7 +10,7 @@ data doesn't leak into your logs.
 
 ## Requirements
 
-Go 1.22 or later.
+Go 1.27 or later.
 
 ## Installation
 
